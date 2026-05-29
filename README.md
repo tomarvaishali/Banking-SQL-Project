@@ -1,2 +1,2 @@
 # Banking-SQL-Project
-This project simulates a real-world banking analytics system using MySQL. The database is designed to manage customers, accounts, branches, transactions, and fraud alerts.  The project demonstrates SQL concepts ranging from basic queries to advanced analytics using.
+This project is a Banking Analytics System built using MySQL to simulate real-world banking operations. It manages customer accounts, transactions, branches, and fraud alerts while demonstrating SQL skills such as joins, subqueries, aggregations, and data analysis. The project focuses on transaction tracking, customer insights, reporting, and fraud monitoring to support business decision-making.
